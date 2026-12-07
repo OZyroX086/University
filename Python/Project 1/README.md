@@ -14,17 +14,6 @@ In proje yek barname sade baraye sabt etelaat daneshjooyan va mohasebe miangin n
 - Tashkhis vaziyat Ghabooli ya Mardoodi
 - Namayesh gozaresh har daneshjoo
 
-## How to Run
-
-1. Python ra nasb konid.
-2. Folder proje ra baz konid.
-3. Terminal ra dar folder proje baz konid.
-4. Command zir ra ejra konid:
-
-```bash
-python student.py
-```
-
 ## Project Structure
 
 ```text

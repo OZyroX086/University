@@ -20,17 +20,6 @@ In proje yek mashin hesab sade ast.
 - Menu System
 - Wait for Enter before returning to the menu
 
-## How to Run
-
-1. Python ra nasb konid.
-2. Folder proje ra baz konid.
-3. Terminal ra dar folder proje baz konid.
-4. Command zir ra ejra konid:
-
-```bash
-python calculator.py
-```
-
 ## Project Structure
 
 ```text
